@@ -1,0 +1,7 @@
+# Ignore the heavy workspaces so Docker doesn't try to upload them
+temp_workspaces
+patient_zero
+node_modules
+.git
+__pycache__
+.env

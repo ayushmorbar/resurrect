@@ -1,0 +1,11 @@
+google-generativeai
+docker
+pytest
+rich
+python-dotenv
+fastapi
+uvicorn
+gitpython
+litellm
+diskcache
+gunicorn
